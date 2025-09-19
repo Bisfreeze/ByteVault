@@ -1,0 +1,7 @@
+requests
+cryptography
+pyperclip
+pygetwindow
+ttkthemes
+pyotp
+argon2-cffi
